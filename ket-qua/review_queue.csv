@@ -1,0 +1,21 @@
+order,seq,frame,track_id,cam,rule,reason,status
+1,sequence_01,7,2,cam03,calib_step,So xe đỗ track2 với xe chạy track7 trước/sau frame8; xác định camera và khoảng lệch,reviewed
+2,sequence_01,8,2,cam03,calib_step,So xe đỗ track2 với xe chạy track7 trước/sau frame8; xác định camera và khoảng lệch,reviewed
+3,sequence_01,19,2,cam03,calib_step,So xe đỗ track2 với xe chạy track7 trước/sau frame8; xác định camera và khoảng lệch,reviewed
+4,sequence_01,9,3,cam01,size_drift,So kích thước hộp với LiDAR trước/sau frame10; đo có tăng 25% thật không,reviewed
+5,sequence_01,10,3,cam01,size_drift,So kích thước hộp với LiDAR trước/sau frame10; đo có tăng 25% thật không,reviewed
+6,sequence_01,19,3,cam01,size_drift,So kích thước hộp với LiDAR trước/sau frame10; đo có tăng 25% thật không,reviewed
+7,sequence_02,10,1,cam01,no_flag_control,Mẫu đối chứng sequence không có cờ; quan sát xe đỗ và xe chạy,reviewed
+8,sequence_02,10,7,cam03,no_flag_control,Mẫu đối chứng camera thứ hai; không suy ra sạch chỉ vì không có cờ,reviewed
+9,sequence_02,10,3,cam05,no_flag_control,Mẫu đối chứng camera thứ ba; ghi rõ phạm vi đã xem,reviewed
+10,sequence_03,0,7,cam05,moving_only,So xe chạy track7 và xe đỗ cùng frame; kiểm cả ngay sau đoạn cờ kết thúc,reviewed
+11,sequence_03,9,7,cam05,moving_only,So xe chạy track7 và xe đỗ cùng frame; kiểm cả ngay sau đoạn cờ kết thúc,reviewed
+12,sequence_03,10,7,cam05,moving_only,So xe chạy track7 và xe đỗ cùng frame; kiểm cả ngay sau đoạn cờ kết thúc,reviewed
+13,sequence_03,5,2,cam01,yaw_flip,Quan sát hướng hộp trước/trong/sau đoạn6-9 và điểm LiDAR,reviewed
+14,sequence_03,6,2,cam01,yaw_flip,Quan sát hướng hộp trước/trong/sau đoạn6-9 và điểm LiDAR,reviewed
+15,sequence_03,10,2,cam01,yaw_flip,Quan sát hướng hộp trước/trong/sau đoạn6-9 và điểm LiDAR,reviewed
+16,sequence_03,11,4,cam01,implied_speed,Quan sát đồng thời track4 và track6 có đổi danh tính ở bước11-12 không,reviewed
+17,sequence_03,12,4,cam01,implied_speed,Quan sát đồng thời track4 và track6 có đổi danh tính ở bước11-12 không,reviewed
+18,sequence_04,0,5,cam01,size_plausible,"So hộp dài9.50m với LiDAR và lớp xe, tránh nhầm xe dài thật",reviewed
+19,sequence_04,4,90,cam01,no_support,Tìm track90 trong 3D và kiểm không có điểm; không có residual không có nghĩa là khớp ảnh,reviewed
+20,sequence_04,11,90,cam01,no_support,Tìm track90 trong 3D và kiểm không có điểm; không có residual không có nghĩa là khớp ảnh,reviewed

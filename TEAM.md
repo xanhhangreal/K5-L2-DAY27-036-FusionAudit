@@ -2,31 +2,33 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm (mã nhóm):
-- Lớp / Level:
-- Nhánh thực hiện: A / B / C
-- Repo nhóm: `K5-<Level>-DAY27-<TenNhom>-FusionAudit`
+- Tên nhóm (mã nhóm): 036
+- Lớp / Level: L2
+- Nhánh thực hiện: A
+- Repo nhóm: https://github.com/xanhhangreal/K5-L2-DAY27-036-FusionAudit
+- Ngoại lệ: coach đã cho phép nhóm 3 người, theo xác nhận của nhóm. Giữ nguyên labkit và ghi riêng lỗi yêu cầu tối thiểu 4 MSSV.
 
 ## Thành viên
 
-Điền đầy đủ thành viên (4–5 người). Dùng cột `Bí danh` (`P1` … `P5`) khi ghi cột `reviewer` trong `ket-qua/audit_log.csv`.
+Dùng bí danh P1/P2/P3 trong cột reviewer. Vai trò dưới đây là phân công, chưa phải xác nhận đóng góp đã hoàn thành.
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-|   2 | ...    | ...  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
-|   3 | ...    | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt; kiêm Điều phối nếu nhóm 4) |
-|   4 | ...    | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+| 1 | Nguyễn Xuân Anh | 2A202603117 | anhhnguyenkaz@gmail.com | P1 | Chạy lệnh, tổng hợp health/flags, quản lý Git và khóa ngưỡng; sequence 01–02 |
+| 2 | Nguyễn Anh Thư | 2A202603084 | 26ai.thuna@vinuni.edu.vn | P2 | Phân tích ngưỡng, xác nhận cờ, người duy nhất ghi audit_log; sequence 03 |
+| 3 | Hồ Xuân Hùng | 2A202603062 | hohung16124@gmail.com | P3 | Nguyên nhân, QC, báo cáo nhóm, 5 slide; sequence 04 |
 
-*(Nếu nhóm 5 người, thêm dòng `5` với bí danh `P5`, vai trò `Điều phối (giữ giờ, 5 slide)`.)*
+Sequence 05 do P1 chạy sau khóa ngưỡng; cả nhóm phản biện. Mỗi thành viên tự hoàn thiện báo cáo cá nhân và Exit ticket.
 
-Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Trưởng nhật ký là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
+Cả sequence 01–04 đã tập trung trên máy P1 tại CVAT Day 27 (localhost:8087), theo yêu cầu của nhóm. P2/P3 vẫn phụ trách nội dung sequence 03/04 và cùng kiểm trên máy này. Trưởng nhật ký là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+AI đã quan sát CVAT frame0 theo ủy quyền của Nguyễn Xuân Anh; lượt T1 miễn quỹ. Reviewer là người phụ trách, không phải tuyên bố người đó trực tiếp thực hiện từng quan sát.
+
+- Xe đỗ track: 2 (median0.566m/s,368 điểm hỗ trợ)
+- Xe chạy track: 7 (median13.055m/s,380 điểm hỗ trợ)
+- Nhân chứng đang bất đồng (nếu có): ở mẫu frame0 chưa thấy bất đồng rõ; residual cam03 track2/7 là1.067/2.951px.
 
 ## Cá nhân
 

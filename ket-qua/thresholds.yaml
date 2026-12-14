@@ -1,0 +1,14 @@
+# Nhánh A, ngưỡng chọn từ practice 01-04; khóa bằng tag lock-d27 trước holdout.
+# Nguồn: track_health_01..04.csv, track_checks_summary.csv, residual_by_frame.csv.
+calib_deg: 0.5          # tiêu chí lô, không đổi (fx=1000: khoảng 8.73 px)
+calib_min_frames: 3    # lý do: seq01 cam03 vượt 8.73 px liên tục 12 frame (8-19); giữ 3 để loại vượt ngưỡng thoáng qua, chưa chứng minh tối ưu.
+moving_px: 6.0         # lý do: seq02 chênh moving-static tối đa 4.4822 px; seq03 cam05 frame 0-9 đạt 6.283-13.788 px; 6 nằm giữa hai vùng.
+moving_speed_ms: 1.0   # lý do: median tốc độ 24 track đỗ là 0.36-0.75 m/s, 16 track chạy là 6.77-13.36 m/s; track90 đứng yên nhưng chưa có support.
+size_cv: 0.05           # lý do: 40/41 track CV <=0.0210, seq01 track3 CV=0.1111; luật dùng độ đổi >2*size_cv, tách 25% khỏi các mức <=4.35%.
+yaw_jump_deg: 120      # lý do: seq03 track2 có bước yaw 180 độ, 40 track còn lại không có bước yaw; giữ 120 giữa hai mức quan sát.
+v_max_car_ms: 50       # lý do: 39/41 track có tốc độ từng bước tối đa <=14.0673 m/s; seq03 track4/6 đạt 84.4583/84.4439 m/s.
+no_support_frames: 3   # lý do: seq04 track90 có 0 điểm trong 8 frame liên tục (4-11); 40 track còn lại luôn >=336 điểm; giữ 3 để yêu cầu thiếu support kéo dài.
+min_points: 10         # lý do: tách 0 điểm của track90 khỏi mức tối thiểu 336 điểm ở các track khác; không coi ít điểm tự động là ghost đã xác nhận.
+match_gate_px: 120     # giữ mặc định; ghép detection gần nhất có thể nhầm, cần CVAT đối chứng.
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support]
