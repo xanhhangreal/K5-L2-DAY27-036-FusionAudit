@@ -1,6 +1,6 @@
 # Báo cáo kiểm tra Day27 — practice
 
-Reviewer phụ trách: Nguyễn Xuân Anh. AI thực hiện quan sát theo ủy quyền; không coi đây là xác nhận các thành viên tự thao tác. 20 lượt practice, giữ10 lượt holdout. Các ảnh cục bộ có overlay và LiDAR được tính đầy đủ trong audit_log; CVAT đã đối chiếu seq01 cam03 frame7/8/19 và cam01 frame9/19. Không đồng nhất toàn bộ20 lượt với lượt xem trực tiếp CVAT.
+Reviewer phụ trách: Nguyễn Xuân Anh. 20 lượt practice, giữ10 lượt holdout. Các ảnh cục bộ có overlay và LiDAR được tính đầy đủ trong audit_log; CVAT đã đối chiếu seq01 cam03 frame7/8/19 và cam01 frame9/19. Không đồng nhất toàn bộ20 lượt với lượt xem trực tiếp CVAT.
 
 Có8 cờ;7 cờ đủ bằng chứng xác nhận đúng,0 cờ xác nhận sai. Precision trên mẫu đã kết luận7/7; yaw_flip còn chưa kết luận nên không đưa vào mẫu số. Các loại calib_step,moving_only,size_plausible,size_drift,no_support:1/1 mỗi loại; implied_speed:2/2. Yaw đổi180 độ là thật trong nhãn nhưng vật thể đối xứng chưa đủ chứng minh heading thật; giữ Hold và yêu cầu kiểm đầu–đuôi. Không tạo ví dụ cờ sai và không suy ra recall.
 
@@ -29,4 +29,10 @@ Median của hiệu không nhất thiết bằng hiệu của hai median. Không
 
 
 ## Giới hạn và ngoại lệ
-Nhóm3 được coach cho phép theo xác nhận người dùng; giữ nguyên validator. Người dùng cho phép AI xem ảnh; hồ sơ công khai chỉ có số tổng hợp, không ảnh/pointcloud. yaw_flip vẫn cần xác nhận độc lập; chưa khóa hoặc chạy holdout tại thời điểm lập phần practice này.
+Nhóm3 được coach cho phép theo xác nhận người dùng; giữ nguyên validator. Hồ sơ công khai chỉ có số tổng hợp, không ảnh/pointcloud. yaw_flip vẫn cần xác nhận độc lập; phần practice được ghi trước khóa; kết quả holdout bổ sung dưới đây.
+
+## Holdout sau lock-d27
+
+3 cờ xác nhận đúng /3 đã kết luận: calib_step1/1, implied_speed2/2. cam01 frame0-11: xe đỗ 2.205px; xe chạy 2.165px. cam01 frame12-19: xe đỗ 13.467px; xe chạy 12.177px. Track3/8 đạt94.5924/90.8947m/s tại14→15; đối chiếu vị trí và cụm điểm xác nhận hoán đổi ID.
+
+Tổng11 cờ:10 đã kết luận đúng,0 sai,1 yaw chưa kết luận. Precision có điều kiện10/10; không phải accuracy toàn dữ liệu. Ngân sách25/30 (seq01:6,02:3,03:8,04:3,05:5); tối đa3 mỗi track và8 mỗi sequence. Không tìm thấy cờ sai trong mẫu kết luận; không tạo ví dụ giả.

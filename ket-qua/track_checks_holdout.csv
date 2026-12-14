@@ -1,0 +1,11 @@
+seq,track_id,max_step_speed_ms,max_relative_size_change,min_support_points,max_support_points,low_support_runs,max_low_support_run_frames
+sequence_05,1,1.3164,0.0,332,390,,0
+sequence_05,2,1.1392,0.0,347,391,,0
+sequence_05,3,94.5924,0.0205,353,395,,0
+sequence_05,4,1.2573,0.0,348,386,,0
+sequence_05,5,1.2391,0.0,353,408,,0
+sequence_05,6,0.9853,0.0,340,394,,0
+sequence_05,7,8.6375,0.0,343,392,,0
+sequence_05,8,90.8947,0.0209,350,392,,0
+sequence_05,9,11.7256,0.0,351,393,,0
+sequence_05,10,9.8878,0.0,350,402,,0

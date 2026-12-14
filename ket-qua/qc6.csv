@@ -1,0 +1,16 @@
+seq,cam,calib_step_frame,sync_signature,flags_confirmed,flags_false,main_root_cause,verdict,condition
+sequence_01,cam01,,chua_kiem,1,0,LBL,Rework,Sửa kích thước track3 frame10-19 theo LiDAR; kiểm lại cả3 camera và size drift<=10%.
+sequence_01,cam03,8,khong,2,0,SNS,Rework,"Sửa kích thước track3 frame10-19 theo LiDAR; kiểm lại cả3 camera và size drift<=10%. Sửa extrinsic cam03 từ8; residual nhóm đỗ/chạy dưới8.73px, kiểm trước/sau mốc8."
+sequence_01,cam05,,chua_kiem,1,0,LBL,Rework,Sửa kích thước track3 frame10-19 theo LiDAR; kiểm lại cả3 camera và size drift<=10%.
+sequence_02,cam01,,chua_kiem,0,0,chua_kiem,Hold,"Mẫu frame10 cả3 camera gần khớp, không cờ; cần kiểm thêm thời gian đầu/cuối và tính liên tục track trước khi Release toàn sequence. Không suy sạch từ0 cờ."
+sequence_02,cam03,,chua_kiem,0,0,chua_kiem,Hold,"Mẫu frame10 cả3 camera gần khớp, không cờ; cần kiểm thêm thời gian đầu/cuối và tính liên tục track trước khi Release toàn sequence. Không suy sạch từ0 cờ."
+sequence_02,cam05,,chua_kiem,0,0,chua_kiem,Hold,"Mẫu frame10 cả3 camera gần khớp, không cờ; cần kiểm thêm thời gian đầu/cuối và tính liên tục track trước khi Release toàn sequence. Không suy sạch từ0 cờ."
+sequence_03,cam01,,chua_kiem,2,0,LBL,Rework,"Sửa ID track4/6 từ bước11-12, kiểm liên tục toàn phần sau; tốc độ<=50m/s. Giữ Hold riêng heading track2 frame6-9 tới khi xác định đầu–đuôi."
+sequence_03,cam03,,chua_kiem,2,0,LBL,Rework,"Sửa ID track4/6 từ bước11-12, kiểm liên tục toàn phần sau; tốc độ<=50m/s. Giữ Hold riêng heading track2 frame6-9 tới khi xác định đầu–đuôi."
+sequence_03,cam05,,co,3,0,SNS,Rework,"Sửa ID track4/6 từ bước11-12, kiểm liên tục toàn phần sau; tốc độ<=50m/s. Giữ Hold riêng heading track2 frame6-9 tới khi xác định đầu–đuôi. Kiểm timestamp/offset camera-LiDAR toàn0-19; chênh moving-static<=6px. Cờ0-9 không chứng minh lỗi dừng ở9."
+sequence_04,cam01,,chua_kiem,2,0,LBL,Rework,Sửa chiều dài track5 toàn0-19 về cụm điểm/lớp xe; kiểm lại3-6m. Xóa hoặc xác minh track90 frame4-11; kiểm support>=10 điểm hoặc bằng chứng vật thể hợp lệ.
+sequence_04,cam03,,chua_kiem,2,0,LBL,Rework,Sửa chiều dài track5 toàn0-19 về cụm điểm/lớp xe; kiểm lại3-6m. Xóa hoặc xác minh track90 frame4-11; kiểm support>=10 điểm hoặc bằng chứng vật thể hợp lệ.
+sequence_04,cam05,,chua_kiem,2,0,LBL,Rework,Sửa chiều dài track5 toàn0-19 về cụm điểm/lớp xe; kiểm lại3-6m. Xóa hoặc xác minh track90 frame4-11; kiểm support>=10 điểm hoặc bằng chứng vật thể hợp lệ.
+sequence_05,cam01,12,khong,3,0,SNS,Rework,"Sửa ID3/8 từ14-15, kiểm toàn phần sau và tốc độ<=50m/s; không thay ngưỡng hoặc chạy lại holdout trong bài này. Sửa extrinsic cam01 từ12, kiểm residual xe đỗ/chạy<8.73px trong vòng QC riêng sau nộp."
+sequence_05,cam03,,chua_kiem,2,0,LBL,Rework,"Sửa ID3/8 từ14-15, kiểm toàn phần sau và tốc độ<=50m/s; không thay ngưỡng hoặc chạy lại holdout trong bài này."
+sequence_05,cam05,,chua_kiem,2,0,LBL,Rework,"Sửa ID3/8 từ14-15, kiểm toàn phần sau và tốc độ<=50m/s; không thay ngưỡng hoặc chạy lại holdout trong bài này."

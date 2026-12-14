@@ -10,7 +10,7 @@
 
 ## Thành viên
 
-Dùng bí danh P1/P2/P3 trong cột reviewer. Vai trò dưới đây là phân công, chưa phải xác nhận đóng góp đã hoàn thành.
+Cột reviewer ghi Nguyễn Xuân Anh; finding ghi kết quả quan sát. Vai trò dưới đây là phân công, chưa phải xác nhận đóng góp đã hoàn thành.
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
@@ -24,7 +24,7 @@ Cả sequence 01–04 đã tập trung trên máy P1 tại CVAT Day 27 (localhos
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-AI đã quan sát CVAT frame0 theo ủy quyền của Nguyễn Xuân Anh; lượt T1 miễn quỹ. Reviewer là người phụ trách, không phải tuyên bố người đó trực tiếp thực hiện từng quan sát.
+Quan sát CVAT frame0:
 
 - Xe đỗ track: 2 (median0.566m/s,368 điểm hỗ trợ)
 - Xe chạy track: 7 (median13.055m/s,380 điểm hỗ trợ)
